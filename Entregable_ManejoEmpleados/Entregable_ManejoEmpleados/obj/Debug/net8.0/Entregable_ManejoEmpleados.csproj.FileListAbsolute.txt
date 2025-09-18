@@ -1,0 +1,14 @@
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\bin\Debug\net8.0\Entregable_ManejoEmpleados.deps.json
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\bin\Debug\net8.0\Entregable_ManejoEmpleados.runtimeconfig.json
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\bin\Debug\net8.0\Entregable_ManejoEmpleados.dll
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\bin\Debug\net8.0\Entregable_ManejoEmpleados.pdb
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\obj\Debug\net8.0\Entregable_ManejoEmpleados.csproj.AssemblyReference.cache
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\obj\Debug\net8.0\Entregable_ManejoEmpleados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\obj\Debug\net8.0\Entregable_ManejoEmpleados.AssemblyInfoInputs.cache
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\obj\Debug\net8.0\Entregable_ManejoEmpleados.AssemblyInfo.cs
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\obj\Debug\net8.0\Entregable_ManejoEmpleados.csproj.CoreCompileInputs.cache
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\obj\Debug\net8.0\Entregable_ManejoEmpleados.dll
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\obj\Debug\net8.0\refint\Entregable_ManejoEmpleados.dll
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\obj\Debug\net8.0\Entregable_ManejoEmpleados.pdb
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\obj\Debug\net8.0\Entregable_ManejoEmpleados.genruntimeconfig.cache
+C:\Users\leona\OneDrive\Desktop\Ejercicio arreglo y lista- 2\Entregable_ManejoEmpleados\Entregable_ManejoEmpleados\obj\Debug\net8.0\ref\Entregable_ManejoEmpleados.dll
